@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>張品潔 Jenny Chang</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Jenny Chang</div>
+    <div class="controls">
+      <div class="lang-toggle" role="tablist" aria-label="語言切換">
+        <button id="lang-zh" class="active">中文</button>
+        <button id="lang-en">EN</button>
+      </div>
+      <button id="theme-toggle" aria-label="切換主題">○</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <img class="avatar" src="https://upload.wikimedia.org/wikipedia/en/1/15/Peppa_Pig.png" alt="小豬佩琪大頭貼">
+        <div class="hero-text">
+          <h1 data-i18n="name">張品潔</h1>
+          <p class="role" data-i18n="interest">興趣：美食探店</p>
+          <p class="tagline" data-i18n="tagline">喜歡用生活、設計與美食記錄每一天。</p>
+          <div class="cta">
+            <a href="#about" class="btn" data-i18n="learn_more">了解更多</a>
+            <a href="https://www.google.com/maps/search/%E7%BE%8E%E9%A3%9F%E6%8E%A2%E5%BA%97" target="_blank" rel="noreferrer" class="btn secondary" data-i18n="food_hunt">美食探店</a>
+            <a href="#contact" class="btn ghost" data-i18n="contact">聯絡我</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <h2 data-i18n="about">關於我</h2>
+      <p class="lead" data-i18n="about_lead">我是張品潔，也可以叫我 Jenny Chang。喜歡探索城市裡的美食、漂亮角落，以及值得記錄的小事情。</p>
+
+      <div class="cards">
+        <article class="card">
+          <h3 data-i18n="achievement_title">成就</h3>
+          <p data-i18n="achievement">曾經一次吃完 20 盤迴轉壽司。</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="education_title">學歷</h3>
+          <p data-i18n="education">台北醫學大學</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="skills_title">興趣與技能</h3>
+          <ul>
+            <li data-i18n="skill_food">美食探店</li>
+            <li data-i18n="skill_photo">拍照紀錄</li>
+            <li data-i18n="skill_web">網頁設計 (HTML/CSS/JS)</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="story">
+        <h3 data-i18n="story_title">小故事</h3>
+        <p data-i18n="story">大一時為了找好吃的甜點，連續一週跑不同商圈，最後整理出自己的口袋名單。</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="panel">
+      <h2 data-i18n="gallery">美食與生活照片</h2>
+      <div class="grid">
+        <img src="https://picsum.photos/seed/food1/800/600" alt="美食照片">
+        <img src="https://picsum.photos/seed/food2/800/600" alt="餐點照片">
+        <img src="https://picsum.photos/seed/cafe/800/600" alt="咖啡廳照片">
+      </div>
+    </section>
+
+    <section id="contact" class="panel contact">
+      <h2 data-i18n="contact">聯絡我</h2>
+      <p data-i18n="phone">電話：0987654321</p>
+      <p data-i18n="email">Email：jenny.chang@example.com</p>
+      <div class="socials">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <small>&copy; 2026 張品潔 Jenny Chang</small>
+    </footer>
+  </main>
+</body>
+</html>
